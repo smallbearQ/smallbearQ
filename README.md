@@ -1,4 +1,4 @@
-## SAY HELLO
+## SAY HELLO Ciallo～(∠・ω< )⌒★！
 
 Hi Im SMALLBEAR~
 
